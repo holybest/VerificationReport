@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block title %}{{ summary.title }} · {{ report.build.project }}{% endblock %}
+{% block content %}
+{% set r = report.tests %}
+{{ m.page_head(summary, "라벨(테스트 종류) → 테스트 스위트 → 케이스 단위 결과") }}
+
+{% if not r.cases %}
+<section class="panel"><p class="muted">테스트 케이스가 없습니다.</p></section>
+{% else %}
+<section class="panel">
+  {{ m.filter_bar("status", [("failed", "실패", r.count("failed")), ("skipped", "스킵", r.count("skipped")),
+                             ("passed", "성공", r.count("passed"))], "스위트·케이스 이름 검색") }}
+
+  {% for label in groups %}
+  {% set cases = label.all_items() %}
+  <details class="group" data-group open>
+    <summary>
+      <span class="group-name">{{ label.name }}</span>
+      <span class="group-meta">{{ cases | selectattr("status", "equalto", "passed") | list | length }} / {{ cases | length }} 성공</span>
+      {{ m.count_badges([("failed", cases | selectattr("status", "equalto", "failed") | list | length),
+                         ("skipped", cases | selectattr("status", "equalto", "skipped") | list | length)]) }}
+    </summary>
+
+    {% for suite in label.children %}
+    {% set n_fail = suite.items | selectattr("status", "equalto", "failed") | list | length %}
+    <details class="group group-inner" data-group{% if n_fail %} open{% endif %}>
+      <summary>
+        <span class="group-name mono">{{ suite.name }}</span>
+        <span class="group-meta">{{ suite.items | length }}건</span>
+        {{ m.count_badges([("failed", n_fail),
+                           ("skipped", suite.items | selectattr("status", "equalto", "skipped") | list | length)]) }}
+      </summary>
+      <table class="list">
+        <thead><tr><th>케이스</th><th class="col-status">결과</th><th class="num">시간(s)</th></tr></thead>
+        <tbody>
+        {% for c in suite.items %}
+          <tr data-row data-status="{{ c.status }}" data-text="{{ (suite.name ~ '.' ~ c.name) | lower }}">
+            <td>
+              <span class="mono">{{ c.name }}</span>
+              {% if c.location %}<div class="sub mono">{{ c.location.path }}:{{ c.location.line }}</div>{% endif %}
+              {% if c.status == "skipped" and c.message %}<div class="sub">{{ c.message }}</div>{% endif %}
+              {% if c.status == "failed" %}
+              <details class="output">
+                <summary>{{ c.message }}</summary>
+                <pre>{{ c.output or c.message }}</pre>
+              </details>
+              {% endif %}
+            </td>
+            <td class="col-status"><span class="pill pill-{{ c.status }}">{{ {"passed": "성공", "failed": "실패", "skipped": "스킵"}[c.status] }}</span></td>
+            <td class="num">{{ "%.3f" | format(c.time_s) }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    {% endfor %}
+  </details>
+  {% endfor %}
+</section>
+{% endif %}
+<script src="assets/app.js"></script>
+{% endblock %}

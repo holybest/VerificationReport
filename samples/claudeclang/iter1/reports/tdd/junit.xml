@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-clang++"
+	tests="13"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="569c1803efaa"
+	time="0"
+	timestamp="2026-11-27T05:26:02"
+	>
+	<testcase name="tdd.TddClock.RejectsMovingBackwards" classname="tdd.TddClock.RejectsMovingBackwards" time="0.00865245" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddClock.RejectsMovingBackwards
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddClock
+[ RUN      ] TddClock.RejectsMovingBackwards
+[       OK ] TddClock.RejectsMovingBackwards (0 ms)
+[----------] 1 test from TddClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddNormalizer.ValidatesSpeed" classname="tdd.TddNormalizer.ValidatesSpeed" time="0.0080014" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddNormalizer.ValidatesSpeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddNormalizer
+[ RUN      ] TddNormalizer.ValidatesSpeed
+[       OK ] TddNormalizer.ValidatesSpeed (0 ms)
+[----------] 1 test from TddNormalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddNormalizer.UsesSourceTimestampForSpeed" classname="tdd.TddNormalizer.UsesSourceTimestampForSpeed" time="0.00887371" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddNormalizer.UsesSourceTimestampForSpeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddNormalizer
+[ RUN      ] TddNormalizer.UsesSourceTimestampForSpeed
+[       OK ] TddNormalizer.UsesSourceTimestampForSpeed (0 ms)
+[----------] 1 test from TddNormalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddNormalizer.RejectsBadCommands" classname="tdd.TddNormalizer.RejectsBadCommands" time="0.00840606" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddNormalizer.RejectsBadCommands
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddNormalizer
+[ RUN      ] TddNormalizer.RejectsBadCommands
+[       OK ] TddNormalizer.RejectsBadCommands (0 ms)
+[----------] 1 test from TddNormalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddNormalizer.CommandRequestTimeIsEvaluationTime" classname="tdd.TddNormalizer.CommandRequestTimeIsEvaluationTime" time="0.00838824" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddNormalizer.CommandRequestTimeIsEvaluationTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddNormalizer
+[ RUN      ] TddNormalizer.CommandRequestTimeIsEvaluationTime
+[       OK ] TddNormalizer.CommandRequestTimeIsEvaluationTime (0 ms)
+[----------] 1 test from TddNormalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddEngine.IgnitionOffReleases" classname="tdd.TddEngine.IgnitionOffReleases" time="0.010885" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddEngine.IgnitionOffReleases
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddEngine
+[ RUN      ] TddEngine.IgnitionOffReleases
+[       OK ] TddEngine.IgnitionOffReleases (0 ms)
+[----------] 1 test from TddEngine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddEngine.LeftLockOnlyAffectsLeft" classname="tdd.TddEngine.LeftLockOnlyAffectsLeft" time="0.00848886" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddEngine.LeftLockOnlyAffectsLeft
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddEngine
+[ RUN      ] TddEngine.LeftLockOnlyAffectsLeft
+[       OK ] TddEngine.LeftLockOnlyAffectsLeft (0 ms)
+[----------] 1 test from TddEngine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddEngine.AutoLocksWhenMoving" classname="tdd.TddEngine.AutoLocksWhenMoving" time="0.00977537" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddEngine.AutoLocksWhenMoving
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddEngine
+[ RUN      ] TddEngine.AutoLocksWhenMoving
+[       OK ] TddEngine.AutoLocksWhenMoving (0 ms)
+[----------] 1 test from TddEngine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddEngine.UnlockBlockedWhileMoving" classname="tdd.TddEngine.UnlockBlockedWhileMoving" time="0.00899921" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddEngine.UnlockBlockedWhileMoving
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddEngine
+[ RUN      ] TddEngine.UnlockBlockedWhileMoving
+[       OK ] TddEngine.UnlockBlockedWhileMoving (0 ms)
+[----------] 1 test from TddEngine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddEngine.UnlockAppliedWhenStationary" classname="tdd.TddEngine.UnlockAppliedWhenStationary" time="0.00875748" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddEngine.UnlockAppliedWhenStationary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddEngine
+[ RUN      ] TddEngine.UnlockAppliedWhenStationary
+[       OK ] TddEngine.UnlockAppliedWhenStationary (0 ms)
+[----------] 1 test from TddEngine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddController.InputAppliesAtNextEvaluation" classname="tdd.TddController.InputAppliesAtNextEvaluation" time="0.00915447" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddController.InputAppliesAtNextEvaluation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddController
+[ RUN      ] TddController.InputAppliesAtNextEvaluation
+[       OK ] TddController.InputAppliesAtNextEvaluation (0 ms)
+[----------] 1 test from TddController (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddController.ProcessesOneCommandPerCycle" classname="tdd.TddController.ProcessesOneCommandPerCycle" time="0.00929535" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddController.ProcessesOneCommandPerCycle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddController
+[ RUN      ] TddController.ProcessesOneCommandPerCycle
+[       OK ] TddController.ProcessesOneCommandPerCycle (0 ms)
+[----------] 1 test from TddController (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="tdd.TddTypes.ReasonCodeStrings" classname="tdd.TddTypes.ReasonCodeStrings" time="0.00882569" status="run">
+		<properties>
+			<property name="cmake_labels" value="tdd"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = TddTypes.ReasonCodeStrings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TddTypes
+[ RUN      ] TddTypes.ReasonCodeStrings
+[       OK ] TddTypes.ReasonCodeStrings (0 ms)
+[----------] 1 test from TddTypes (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

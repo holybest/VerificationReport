@@ -1,0 +1,44 @@
+{# 상세 페이지 공통 부품 #}
+
+{% macro page_head(summary, subtitle) %}
+<section class="hero">
+  <div>
+    <h1>{{ summary.title }}</h1>
+    <p class="muted">{{ subtitle }}</p>
+  </div>
+  <span class="badge badge-lg badge-{{ summary.status.value }}">{{ summary.status.label }}</span>
+</section>
+{% if summary.metrics %}
+<section class="tiles">
+  {% for name, value in summary.metrics if not name.startswith("└") %}
+  <div class="tile"><span class="tile-label">{{ name }}</span><span class="tile-value">{{ value }}</span></div>
+  {% endfor %}
+</section>
+{% endif %}
+{% endmacro %}
+
+{# chips: [(값, 표시 이름, 건수)] — 행의 data-{{ key }} 값으로 거른다 #}
+{% macro filter_bar(key, chips, placeholder) %}
+<div class="filter-bar" data-filter-root>
+  <input type="search" class="filter-text" placeholder="{{ placeholder }}" aria-label="검색" data-filter-text>
+  <div class="chips" role="group" aria-label="필터">
+    {% for value, label, n in chips %}
+    <label class="chip chip-{{ value }}">
+      <input type="checkbox" checked data-filter-key="{{ key }}" value="{{ value }}">
+      {{ label }} <span class="chip-count">{{ n }}</span>
+    </label>
+    {% endfor %}
+  </div>
+  <div class="tree-tools">
+    <button type="button" data-expand="open">모두 펼치기</button>
+    <button type="button" data-expand="close">모두 접기</button>
+  </div>
+</div>
+<p class="muted filter-empty" hidden data-filter-empty>조건에 맞는 항목이 없습니다.</p>
+{% endmacro %}
+
+{% macro count_badges(counts) %}
+<span class="group-counts">
+  {% for cls, n in counts if n %}<span class="pill pill-{{ cls }}">{{ n }}</span>{% endfor %}
+</span>
+{% endmacro %}

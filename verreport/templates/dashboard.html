@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>빌드 검증 결과</h1>
+    <dl class="build-meta">
+      <div><dt>프로젝트</dt><dd>{{ report.build.project }}</dd></div>
+      {% if report.build.build_id %}<div><dt>빌드</dt><dd>#{{ report.build.build_id }}</dd></div>{% endif %}
+      <div><dt>빌드 일시</dt><dd>{{ report.build.build_time | datetime }}</dd></div>
+    </dl>
+  </div>
+  <div class="verdict verdict-{{ report.overall.value }}">
+    <span class="verdict-label">전체 판정</span>
+    <span class="verdict-value">{{ report.overall.label }}</span>
+  </div>
+</section>
+
+<section class="cards">
+  {% for s in report.summaries %}
+  <article class="card">
+    <header>
+      <h2>{{ s.title }}</h2>
+      <span class="badge badge-{{ s.status.value }}">{{ s.status.label }}</span>
+    </header>
+    <div class="chart">
+      {% if s.chart %}{{ s.chart }}{% else %}<div class="viz-empty">{{ "읽기 실패" if s.status.value == "fail" else "데이터 없음" }}</div>{% endif %}
+    </div>
+    {% if s.grid_rows %}
+    <table class="grid">
+      <thead><tr>{% for h in s.grid_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in s.grid_rows %}
+        <tr>{% for text, bad in row %}<td{% if bad %} class="over"{% endif %}>{{ text }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% if s.note %}<p class="muted small">{{ s.note }}</p>{% endif %}
+    {% elif s.metrics %}
+    <table class="metrics">
+      {% for name, value in s.metrics %}
+      <tr><th scope="row">{{ name }}</th><td>{{ value }}</td></tr>
+      {% endfor %}
+    </table>
+    {% else %}
+    <p class="muted">{{ s.note }}</p>
+    {% endif %}
+    <a class="button" href="{{ s.detail_page }}">상세 결과 보기</a>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="panel">
+  <h2>입력 파일</h2>
+  {% set files = report.inputs.all_paths() %}
+  {% if files %}
+  <table class="list">
+    <thead><tr><th>도구</th><th>파일</th></tr></thead>
+    <tbody>
+      {% for tool, path in files %}
+      <tr><td>{{ tool }}</td><td class="mono">{{ path.as_posix() }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="muted">찾은 입력 파일이 없습니다.</p>
+  {% endif %}
+</section>
+{% endblock %}

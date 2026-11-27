@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-clang++" tests="4" failures="1" disabled="1" skipped="0" time="0" timestamp="2026-11-27T05:10:50">
+	<testcase name="unit.ClockTest.Advances" classname="unit.ClockTest.Advances" time="0.010" status="run">
+		<system-out>[       OK ] ClockTest.Advances (0 ms)</system-out>
+	</testcase>
+	<testcase name="unit.ClockTest.RejectsNegative" classname="unit.ClockTest.RejectsNegative" time="0.020" status="fail">
+		<failure message="Failed"/>
+		<system-out>/work/tests/unit/test_clock.cpp:42: Failure
+Expected equality of these values:
+  clock.now_ms()
+    Which is: 5
+  0
+[  FAILED  ] ClockTest.RejectsNegative (0 ms)</system-out>
+	</testcase>
+	<testcase name="unit.ClockTest.DISABLED_Slow" classname="unit.ClockTest.DISABLED_Slow" time="0" status="disabled">
+		<skipped message="Disabled"/>
+	</testcase>
+	<testcase name="plain_ctest" classname="plain_ctest" time="0.5" status="run"/>
+</testsuite>

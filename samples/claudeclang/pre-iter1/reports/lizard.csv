@@ -1,0 +1,35 @@
+1,1,16,1,1,"childlock::ManualClock::ManualClock@19-19@src/clock.cpp","src/clock.cpp","childlock::ManualClock::ManualClock","childlock::ManualClock::ManualClock( std :: int64_t start_ms)",19,19
+3,1,11,0,3,"childlock::ManualClock::now_ms@21-23@src/clock.cpp","src/clock.cpp","childlock::ManualClock::now_ms","childlock::ManualClock::now_ms() const",21,23
+8,2,39,1,9,"childlock::ManualClock::set_ms@25-33@src/clock.cpp","src/clock.cpp","childlock::ManualClock::set_ms","childlock::ManualClock::set_ms( std :: int64_t time_ms)",25,33
+8,2,39,1,9,"childlock::ManualClock::advance_ms@35-43@src/clock.cpp","src/clock.cpp","childlock::ManualClock::advance_ms","childlock::ManualClock::advance_ms( std :: int64_t delta_ms)",35,43
+1,1,25,1,1,"childlock::Controller::Controller@24-24@src/controller.cpp","src/controller.cpp","childlock::Controller::Controller","childlock::Controller::Controller( const Clock & clock)",24,24
+5,1,35,1,6,"childlock::Controller::submit_vehicle@26-31@src/controller.cpp","src/controller.cpp","childlock::Controller::submit_vehicle","childlock::Controller::submit_vehicle( const RawVehicleSignals & raw)",26,31
+5,1,29,1,5,"childlock::Controller::submit_command@33-37@src/controller.cpp","src/controller.cpp","childlock::Controller::submit_command","childlock::Controller::submit_command( const RawDriverCommand & raw)",33,37
+9,2,48,0,10,"childlock::Controller::run_due_cycles@39-48@src/controller.cpp","src/controller.cpp","childlock::Controller::run_due_cycles","childlock::Controller::run_due_cycles()",39,48
+3,1,13,0,3,"childlock::Controller::outputs@50-52@src/controller.cpp","src/controller.cpp","childlock::Controller::outputs","childlock::Controller::outputs() const",50,52
+3,1,11,0,3,"childlock::Controller::decision@54-56@src/controller.cpp","src/controller.cpp","childlock::Controller::decision","childlock::Controller::decision() const",54,56
+3,1,11,0,3,"childlock::Controller::last_evaluation_ms@58-60@src/controller.cpp","src/controller.cpp","childlock::Controller::last_evaluation_ms","childlock::Controller::last_evaluation_ms() const",58,60
+3,1,11,0,3,"childlock::Controller::evaluation_count@62-64@src/controller.cpp","src/controller.cpp","childlock::Controller::evaluation_count","childlock::Controller::evaluation_count() const",62,64
+3,1,11,0,3,"childlock::Controller::last_command@66-68@src/controller.cpp","src/controller.cpp","childlock::Controller::last_command","childlock::Controller::last_command() const",66,68
+14,2,89,1,15,"childlock::Controller::evaluate_at@70-84@src/controller.cpp","src/controller.cpp","childlock::Controller::evaluate_at","childlock::Controller::evaluate_at( std :: int64_t evaluation_ms)",70,84
+7,3,49,2,7,"childlock::next_state@36-42@src/decision_engine.cpp","src/decision_engine.cpp","childlock::next_state","childlock::next_state( const Signal<bool> & ignition , OperatingState previous)",36,42
+4,2,34,1,4,"childlock::is_ignition_off@49-52@src/decision_engine.cpp","src/decision_engine.cpp","childlock::is_ignition_off","childlock::is_ignition_off( const Signal<bool> & ignition)",49,52
+4,2,37,1,4,"childlock::is_moving@59-62@src/decision_engine.cpp","src/decision_engine.cpp","childlock::is_moving","childlock::is_moving( const Signal<double> & speed)",59,62
+4,2,37,1,4,"childlock::is_stationary@69-72@src/decision_engine.cpp","src/decision_engine.cpp","childlock::is_stationary","childlock::is_stationary( const Signal<double> & speed)",69,72
+10,3,55,3,10,"childlock::set_sides@81-90@src/decision_engine.cpp","src/decision_engine.cpp","childlock::set_sides","childlock::set_sides( const LockOutputs & outputs , Side side , LockState state)",81,90
+15,4,133,3,15,"childlock::apply_command@99-113@src/decision_engine.cpp","src/decision_engine.cpp","childlock::apply_command","childlock::apply_command( const Decision & current , const CommandResult & command , bool stationary)",99,113
+12,3,83,3,12,"childlock::apply_normal_rules@122-133@src/decision_engine.cpp","src/decision_engine.cpp","childlock::apply_normal_rules","childlock::apply_normal_rules( const Decision & current , const Signal<double> & speed , const std :: optional<CommandResult> & command)",122,133
+13,3,99,2,14,"childlock::DecisionEngine::evaluate@137-150@src/decision_engine.cpp","src/decision_engine.cpp","childlock::DecisionEngine::evaluate","childlock::DecisionEngine::evaluate( const VehicleSnapshot & snapshot , const std :: optional<CommandResult> & command)",137,150
+3,1,11,0,3,"childlock::DecisionEngine::current@152-154@src/decision_engine.cpp","src/decision_engine.cpp","childlock::DecisionEngine::current","childlock::DecisionEngine::current() const",152,154
+9,2,103,3,9,"childlock::lookup@71-79@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::lookup","childlock::lookup( const std :: string & text , const std :: array<Entry<E>,N> & table , E & value)",71,79
+11,4,107,2,11,"childlock::parse_number@87-97@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::parse_number","childlock::parse_number( const std :: string & text , double & value)",87,97
+11,5,80,2,11,"childlock::make_speed@105-115@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::make_speed","childlock::make_speed( const RawField & raw , std :: int64_t updated_at_ms)",105,115
+11,3,85,3,11,"childlock::make_enum_signal@125-135@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::make_enum_signal","childlock::make_enum_signal( const RawField & raw , const std :: array<Entry<E>,N> & table , std :: int64_t updated_at_ms)",125,135
+9,5,78,2,9,"childlock::source_time_ms@143-151@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::source_time_ms","childlock::source_time_ms( const RawField & raw , std :: int64_t received_at_ms)",143,151
+13,7,138,2,13,"childlock::check_command@159-171@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::check_command","childlock::check_command( const RawDriverCommand & raw , DriverCommand & command)",159,171
+10,1,101,2,10,"childlock::normalize_vehicle@175-184@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::normalize_vehicle","childlock::normalize_vehicle( const RawVehicleSignals & raw , std :: int64_t received_at_ms)",175,184
+7,1,57,2,7,"childlock::normalize_command@186-192@src/input_normalizer.cpp","src/input_normalizer.cpp","childlock::normalize_command","childlock::normalize_command( const RawDriverCommand & raw , std :: int64_t evaluation_ms)",186,192
+4,1,29,1,4,"childlock::to_string@49-52@src/types.cpp","src/types.cpp","childlock::to_string","childlock::to_string( LockState value)",49,52
+4,1,29,1,4,"childlock::to_string@54-57@src/types.cpp","src/types.cpp","childlock::to_string","childlock::to_string( Validity value)",54,57
+4,1,29,1,4,"childlock::to_string@59-62@src/types.cpp","src/types.cpp","childlock::to_string","childlock::to_string( OperatingState value)",59,62
+4,1,29,1,4,"childlock::to_string@64-67@src/types.cpp","src/types.cpp","childlock::to_string","childlock::to_string( ReasonCode value)",64,67

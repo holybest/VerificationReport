@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block title %}{{ summary.title }} · {{ report.build.project }}{% endblock %}
+{% block content %}
+{% set r = report.cppcheck %}
+{{ m.page_head(summary, "모듈 → 파일 → 지적 단위 결과" ~ (" · Cppcheck " ~ r.version if r.version else "")) }}
+
+{% if not r.issues %}
+<section class="panel"><p class="muted">지적 사항이 없습니다.</p></section>
+{% else %}
+<section class="panel">
+  <h2>규칙별 건수</h2>
+  <table class="list">
+    <thead><tr><th>규칙</th><th>심각도</th><th class="num">건수</th></tr></thead>
+    <tbody>
+    {% for rule, sev, n in r.by_rule() %}
+      <tr><td class="mono">{{ rule }}</td><td><span class="pill pill-{{ sev }}">{{ sev }}</span></td><td class="num">{{ n }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="panel">
+  <h2>지적 사항</h2>
+  {{ m.filter_bar("severity", chips, "파일·규칙·메시지 검색") }}
+
+  {% set many = r.issues | length > 200 %}
+  {% for module in groups %}
+  <details class="group" data-group{% if not many %} open{% endif %}>
+    <summary>
+      <span class="group-name">{{ module.name }}</span>
+      <span class="group-meta">{{ module.all_items() | length }}건</span>
+    </summary>
+    {% for file in module.children %}
+    <details class="group group-inner" data-group{% if not many %} open{% endif %}>
+      <summary>
+        <span class="group-name mono">{{ file.name }}</span>
+        <span class="group-meta">{{ file.items | length }}건</span>
+      </summary>
+      <table class="list">
+        <thead><tr><th class="num">라인</th><th class="col-status">심각도</th><th>규칙</th><th>메시지</th></tr></thead>
+        <tbody>
+        {% for i in file.items %}
+          <tr data-row data-severity="{{ i.severity }}"
+              data-text="{{ (i.location.path ~ ' ' ~ i.rule_id ~ ' ' ~ i.message) | lower }}">
+            <td class="num">{{ i.location.line if i.location.line is not none else "-" }}</td>
+            <td class="col-status"><span class="pill pill-{{ i.severity }}">{{ i.severity }}</span></td>
+            <td class="mono nowrap">{{ i.rule_id }}{% if i.cwe %}<div class="sub">CWE-{{ i.cwe }}</div>{% endif %}</td>
+            <td>
+              {{ i.message }}
+              {% if i.inconclusive %}<span class="sub">(inconclusive)</span>{% endif %}
+              {% if i.verbose and i.verbose != i.message %}<div class="sub">{{ i.verbose }}</div>{% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    {% endfor %}
+  </details>
+  {% endfor %}
+</section>
+{% endif %}
+<script src="assets/app.js"></script>
+{% endblock %}

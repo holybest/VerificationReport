@@ -1,0 +1,6 @@
+NLOC,CCN,token,PARAM,length,location,file,function,long_name,start,end
+5,1,20,0,6,"ok@10-15@src/a.cpp","src/a.cpp","ns::ok","ns::ok()",10,15
+40,12,300,2,45,"complex@20-64@src/a.cpp","src/a.cpp","ns::complex","ns::complex( int a, int b)",20,64
+85,3,500,1,90,"long_fn@70-159@src\b.cpp","src\b.cpp","ns::long_fn","ns::long_fn( int x)",70,159
+82,11,600,1,81,"both@5-85@lib/c.cpp","lib/c.cpp","both","both( int)",5,85
+10,10,40,0,80,"edge@1-80@lib/c.cpp","lib/c.cpp","edge","edge()",1,80

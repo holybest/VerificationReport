@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-clang++"
+	tests="43"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="569c1803efaa"
+	time="0"
+	timestamp="2026-11-27T05:26:03"
+	>
+	<testcase name="unit.Types.ToString_LockState" classname="unit.Types.ToString_LockState" time="0.00967862" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Types.ToString_LockState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Types
+[ RUN      ] Types.ToString_LockState
+[       OK ] Types.ToString_LockState (0 ms)
+[----------] 1 test from Types (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Types.ToString_Validity" classname="unit.Types.ToString_Validity" time="0.00964749" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Types.ToString_Validity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Types
+[ RUN      ] Types.ToString_Validity
+[       OK ] Types.ToString_Validity (0 ms)
+[----------] 1 test from Types (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Types.ToString_OperatingState" classname="unit.Types.ToString_OperatingState" time="0.0102475" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Types.ToString_OperatingState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Types
+[ RUN      ] Types.ToString_OperatingState
+[       OK ] Types.ToString_OperatingState (0 ms)
+[----------] 1 test from Types (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Types.ToString_ReasonCode" classname="unit.Types.ToString_ReasonCode" time="0.00926768" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Types.ToString_ReasonCode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Types
+[ RUN      ] Types.ToString_ReasonCode
+[       OK ] Types.ToString_ReasonCode (0 ms)
+[----------] 1 test from Types (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.ManualClock.Now_ReturnsStartTime" classname="unit.ManualClock.Now_ReturnsStartTime" time="0.00902012" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = ManualClock.Now_ReturnsStartTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ManualClock
+[ RUN      ] ManualClock.Now_ReturnsStartTime
+[       OK ] ManualClock.Now_ReturnsStartTime (0 ms)
+[----------] 1 test from ManualClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.ManualClock.SetMs_AcceptsSameOrLater" classname="unit.ManualClock.SetMs_AcceptsSameOrLater" time="0.0089164" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = ManualClock.SetMs_AcceptsSameOrLater
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ManualClock
+[ RUN      ] ManualClock.SetMs_AcceptsSameOrLater
+[       OK ] ManualClock.SetMs_AcceptsSameOrLater (0 ms)
+[----------] 1 test from ManualClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.ManualClock.SetMs_RejectsPast" classname="unit.ManualClock.SetMs_RejectsPast" time="0.00920189" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = ManualClock.SetMs_RejectsPast
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ManualClock
+[ RUN      ] ManualClock.SetMs_RejectsPast
+[       OK ] ManualClock.SetMs_RejectsPast (0 ms)
+[----------] 1 test from ManualClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.ManualClock.AdvanceMs_AcceptsZeroAndPositive" classname="unit.ManualClock.AdvanceMs_AcceptsZeroAndPositive" time="0.00923285" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = ManualClock.AdvanceMs_AcceptsZeroAndPositive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ManualClock
+[ RUN      ] ManualClock.AdvanceMs_AcceptsZeroAndPositive
+[       OK ] ManualClock.AdvanceMs_AcceptsZeroAndPositive (0 ms)
+[----------] 1 test from ManualClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.ManualClock.AdvanceMs_RejectsNegative" classname="unit.ManualClock.AdvanceMs_RejectsNegative" time="0.0108598" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = ManualClock.AdvanceMs_RejectsNegative
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ManualClock
+[ RUN      ] ManualClock.AdvanceMs_RejectsNegative
+[       OK ] ManualClock.AdvanceMs_RejectsNegative (0 ms)
+[----------] 1 test from ManualClock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Speed_ValidBoundaries" classname="unit.Normalizer.Speed_ValidBoundaries" time="0.0121464" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Speed_ValidBoundaries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Speed_ValidBoundaries
+[       OK ] Normalizer.Speed_ValidBoundaries (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Speed_InvalidClasses" classname="unit.Normalizer.Speed_InvalidClasses" time="0.0108837" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Speed_InvalidClasses
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Speed_InvalidClasses
+[       OK ] Normalizer.Speed_InvalidClasses (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Gear_ValidAndInvalid" classname="unit.Normalizer.Gear_ValidAndInvalid" time="0.0111298" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Gear_ValidAndInvalid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Gear_ValidAndInvalid
+[       OK ] Normalizer.Gear_ValidAndInvalid (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Boolean_ValidAndInvalid" classname="unit.Normalizer.Boolean_ValidAndInvalid" time="0.00958545" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Boolean_ValidAndInvalid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Boolean_ValidAndInvalid
+[       OK ] Normalizer.Boolean_ValidAndInvalid (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Timestamp_UsesSourceTime" classname="unit.Normalizer.Timestamp_UsesSourceTime" time="0.0103573" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Timestamp_UsesSourceTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Timestamp_UsesSourceTime
+[       OK ] Normalizer.Timestamp_UsesSourceTime (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Timestamp_FallsBackToReceiveTime" classname="unit.Normalizer.Timestamp_FallsBackToReceiveTime" time="0.0104495" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Timestamp_FallsBackToReceiveTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Timestamp_FallsBackToReceiveTime
+[       OK ] Normalizer.Timestamp_FallsBackToReceiveTime (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Command_Accepted" classname="unit.Normalizer.Command_Accepted" time="0.0105659" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Command_Accepted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Command_Accepted
+[       OK ] Normalizer.Command_Accepted (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Command_MissingField" classname="unit.Normalizer.Command_MissingField" time="0.0095252" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Command_MissingField
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Command_MissingField
+[       OK ] Normalizer.Command_MissingField (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Normalizer.Command_Unregistered" classname="unit.Normalizer.Command_Unregistered" time="0.00989862" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Normalizer.Command_Unregistered
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalizer
+[ RUN      ] Normalizer.Command_Unregistered
+[       OK ] Normalizer.Command_Unregistered (0 ms)
+[----------] 1 test from Normalizer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.Current_InitialDecision" classname="unit.Engine.Current_InitialDecision" time="0.0103824" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.Current_InitialDecision
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.Current_InitialDecision
+[       OK ] Engine.Current_InitialDecision (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.OffWithInvalidIgnition_HoldsAndIgnoresRules" classname="unit.Engine.OffWithInvalidIgnition_HoldsAndIgnoresRules" time="0.00985974" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.OffWithInvalidIgnition_HoldsAndIgnoresRules
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.OffWithInvalidIgnition_HoldsAndIgnoresRules
+[       OK ] Engine.OffWithInvalidIgnition_HoldsAndIgnoresRules (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.AutoLock_SpeedBoundary" classname="unit.Engine.AutoLock_SpeedBoundary" time="0.00984116" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.AutoLock_SpeedBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.AutoLock_SpeedBoundary
+[       OK ] Engine.AutoLock_SpeedBoundary (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.InvalidSpeed_NeitherMovingNorStationary" classname="unit.Engine.InvalidSpeed_NeitherMovingNorStationary" time="0.00954094" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.InvalidSpeed_NeitherMovingNorStationary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.InvalidSpeed_NeitherMovingNorStationary
+[       OK ] Engine.InvalidSpeed_NeitherMovingNorStationary (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.Unlock_SpeedBoundary" classname="unit.Engine.Unlock_SpeedBoundary" time="0.00976797" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.Unlock_SpeedBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.Unlock_SpeedBoundary
+[       OK ] Engine.Unlock_SpeedBoundary (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.RightLock_OnlyRight" classname="unit.Engine.RightLock_OnlyRight" time="0.00977828" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.RightLock_OnlyRight
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.RightLock_OnlyRight
+[       OK ] Engine.RightLock_OnlyRight (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Engine.IgnitionOn_AfterOff_ReturnsToNormal" classname="unit.Engine.IgnitionOn_AfterOff_ReturnsToNormal" time="0.00975803" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Engine.IgnitionOn_AfterOff_ReturnsToNormal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engine
+[ RUN      ] Engine.IgnitionOn_AfterOff_ReturnsToNormal
+[       OK ] Engine.IgnitionOn_AfterOff_ReturnsToNormal (0 ms)
+[----------] 1 test from Engine (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Controller.Initial_NoEvaluation" classname="unit.Controller.Initial_NoEvaluation" time="0.0096848" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Controller.Initial_NoEvaluation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.Initial_NoEvaluation
+[       OK ] Controller.Initial_NoEvaluation (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Controller.RunDueCycles_EveryPeriod" classname="unit.Controller.RunDueCycles_EveryPeriod" time="0.00953854" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Controller.RunDueCycles_EveryPeriod
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.RunDueCycles_EveryPeriod
+[       OK ] Controller.RunDueCycles_EveryPeriod (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Controller.SubmitVehicle_AppliesAtNextEvaluation" classname="unit.Controller.SubmitVehicle_AppliesAtNextEvaluation" time="0.0110665" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Controller.SubmitVehicle_AppliesAtNextEvaluation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.SubmitVehicle_AppliesAtNextEvaluation
+[       OK ] Controller.SubmitVehicle_AppliesAtNextEvaluation (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Controller.Commands_OnePerCycleWithEvaluationTime" classname="unit.Controller.Commands_OnePerCycleWithEvaluationTime" time="0.0100282" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Controller.Commands_OnePerCycleWithEvaluationTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.Commands_OnePerCycleWithEvaluationTime
+[       OK ] Controller.Commands_OnePerCycleWithEvaluationTime (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Controller.RejectedCommand_ReasonAndOutputsUnchanged" classname="unit.Controller.RejectedCommand_ReasonAndOutputsUnchanged" time="0.00944823" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Controller.RejectedCommand_ReasonAndOutputsUnchanged
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.RejectedCommand_ReasonAndOutputsUnchanged
+[       OK ] Controller.RejectedCommand_ReasonAndOutputsUnchanged (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/on_s30_rejected_released  # GetParam() = 80-byte object &lt;14-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 92-80 FD-7F 00-00 02-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-01 01-00 06-00 ..." classname="unit.Pairwise/EnginePict.Row/on_s30_rejected_released  # GetParam() = 80-byte object &lt;14-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 92-80 FD-7F 00-00 02-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-01 01-00 06-00 ..." time="0.011186" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/on_s30_rejected_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/on_s30_rejected_released
+[       OK ] Pairwise/EnginePict.Row/on_s30_rejected_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/inv_s29_none_locked  # GetParam() = 80-byte object &lt;2D-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-01 01-00 03-00 ..." classname="unit.Pairwise/EnginePict.Row/inv_s29_none_locked  # GetParam() = 80-byte object &lt;2D-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-01 01-00 03-00 ..." time="0.0105098" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/inv_s29_none_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/inv_s29_none_locked
+[       OK ] Pairwise/EnginePict.Row/inv_s29_none_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/off_s29_lockleft_released  # GetParam() = 80-byte object &lt;41-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-01 04-00 ..." classname="unit.Pairwise/EnginePict.Row/off_s29_lockleft_released  # GetParam() = 80-byte object &lt;41-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-01 04-00 ..." time="0.00968372" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/off_s29_lockleft_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/off_s29_lockleft_released
+[       OK ] Pairwise/EnginePict.Row/off_s29_lockleft_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/off_s30_unlockall_locked  # GetParam() = 80-byte object &lt;5B-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 02-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." classname="unit.Pairwise/EnginePict.Row/off_s30_unlockall_locked  # GetParam() = 80-byte object &lt;5B-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 02-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." time="0.00963652" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/off_s30_unlockall_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/off_s30_unlockall_locked
+[       OK ] Pairwise/EnginePict.Row/off_s30_unlockall_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/on_inv_lockleft_locked  # GetParam() = 80-byte object &lt;74-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-E9 E2-76 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-01 01-00 01-00 ..." classname="unit.Pairwise/EnginePict.Row/on_inv_lockleft_locked  # GetParam() = 80-byte object &lt;74-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-E9 E2-76 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-01 01-00 01-00 ..." time="0.00932417" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/on_inv_lockleft_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/on_inv_lockleft_locked
+[       OK ] Pairwise/EnginePict.Row/on_inv_lockleft_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/on_inv_unlockall_released  # GetParam() = 80-byte object &lt;8B-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 E8-2C 26-63 00-00 02-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 05-00 ..." classname="unit.Pairwise/EnginePict.Row/on_inv_unlockall_released  # GetParam() = 80-byte object &lt;8B-DE 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 E8-2C 26-63 00-00 02-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 05-00 ..." time="0.00977457" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/on_inv_unlockall_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/on_inv_unlockall_released
+[       OK ] Pairwise/EnginePict.Row/on_inv_unlockall_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/off_inv_rejected_locked  # GetParam() = 80-byte object &lt;A5-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 00-00 00-00 00-00 02-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." classname="unit.Pairwise/EnginePict.Row/off_inv_rejected_locked  # GetParam() = 80-byte object &lt;A5-DE 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 00-00 00-00 00-00 02-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." time="0.00976638" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/off_inv_rejected_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/off_inv_rejected_locked
+[       OK ] Pairwise/EnginePict.Row/off_inv_rejected_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/inv_s29_rejected_released  # GetParam() = 80-byte object &lt;BD-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 92-80 FD-7F 00-00 02-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 06-00 ..." classname="unit.Pairwise/EnginePict.Row/inv_s29_rejected_released  # GetParam() = 80-byte object &lt;BD-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-06 92-80 FD-7F 00-00 02-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-00 00-00 06-00 ..." time="0.00950962" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/inv_s29_rejected_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/inv_s29_rejected_released
+[       OK ] Pairwise/EnginePict.Row/inv_s29_rejected_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/inv_s30_lockleft_released  # GetParam() = 80-byte object &lt;D7-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 92-80 FD-7F 00-00 00-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-01 01-00 01-00 ..." classname="unit.Pairwise/EnginePict.Row/inv_s30_lockleft_released  # GetParam() = 80-byte object &lt;D7-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 92-80 FD-7F 00-00 00-00 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 00-01 01-00 01-00 ..." time="0.0100505" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/inv_s30_lockleft_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/inv_s30_lockleft_released
+[       OK ] Pairwise/EnginePict.Row/inv_s30_lockleft_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/inv_s29_unlockall_locked  # GetParam() = 80-byte object &lt;F1-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 E8-2C 26-63 00-00 02-01 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-00 02-00 ..." classname="unit.Pairwise/EnginePict.Row/inv_s29_unlockall_locked  # GetParam() = 80-byte object &lt;F1-DE 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 E8-2C 26-63 00-00 02-01 00-80 FD-7F 00-00 00-00 00-00 00-00 00-00 01-00 00-00 00-00 00-00 01-00 00-00 02-00 ..." time="0.0114106" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/inv_s29_unlockall_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/inv_s29_unlockall_locked
+[       OK ] Pairwise/EnginePict.Row/inv_s29_unlockall_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/inv_inv_none_released  # GetParam() = 80-byte object &lt;0A-DF 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 ..." classname="unit.Pairwise/EnginePict.Row/inv_inv_none_released  # GetParam() = 80-byte object &lt;0A-DF 1E-F7 25-63 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 ..." time="0.0095046" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/inv_inv_none_released
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/inv_inv_none_released
+[       OK ] Pairwise/EnginePict.Row/inv_inv_none_released (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/on_s29_none_locked  # GetParam() = 80-byte object &lt;20-DF 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-01 01-00 03-00 ..." classname="unit.Pairwise/EnginePict.Row/on_s29_none_locked  # GetParam() = 80-byte object &lt;20-DF 1E-F7 25-63 00-00 01-01 00-00 00-00 00-00 33-33 33-33 33-33 07-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-01 01-00 03-00 ..." time="0.0107627" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/on_s29_none_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/on_s29_none_locked
+[       OK ] Pairwise/EnginePict.Row/on_s29_none_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="unit.Pairwise/EnginePict.Row/off_s30_none_locked  # GetParam() = 80-byte object &lt;33-DF 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." classname="unit.Pairwise/EnginePict.Row/off_s30_none_locked  # GetParam() = 80-byte object &lt;33-DF 1E-F7 25-63 00-00 00-01 00-00 00-00 00-00 00-00 00-00 00-00 08-40 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 01-00 00-01 04-00 ..." time="0.00937834" status="run">
+		<properties>
+			<property name="cmake_labels" value="unit"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = Pairwise/EnginePict.Row/off_s30_none_locked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Pairwise/EnginePict
+[ RUN      ] Pairwise/EnginePict.Row/off_s30_none_locked
+[       OK ] Pairwise/EnginePict.Row/off_s30_none_locked (0 ms)
+[----------] 1 test from Pairwise/EnginePict (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

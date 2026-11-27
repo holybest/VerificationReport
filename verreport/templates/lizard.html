@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block title %}{{ summary.title }} · {{ report.build.project }}{% endblock %}
+{% block content %}
+{% set r = report.lizard %}
+{{ m.page_head(summary, "기준: 순환복잡도(CCN) " ~ r.ccn_max ~ " 초과, 함수 라인 수 " ~ r.length_max ~ " 초과 · 모듈 → 파일 → 함수") }}
+{% if summary.note %}<p class="notice">{{ summary.note }}</p>{% endif %}
+
+{% macro metric(value, over) %}<td class="num{% if over %} over{% endif %}">{{ "-" if value is none else value }}</td>{% endmacro %}
+
+{% macro fn_rows(items, with_path) %}
+<table class="list">
+  <thead><tr>
+    <th>함수</th>{% if with_path %}<th>위치</th>{% endif %}
+    <th class="num">CCN</th><th class="num">NLOC</th><th class="num">라인 수</th>{% if not with_path %}<th class="num">줄</th>{% endif %}
+  </tr></thead>
+  <tbody>
+  {% for f in items %}
+    <tr data-row data-kind="{{ 'violation' if f.violated else 'ok' }}"
+        data-text="{{ (f.location.path ~ ' ' ~ f.location.function ~ ' ' ~ f.long_name) | lower }}">
+      <td>
+        <span class="mono">{{ f.location.function }}</span>
+        {% if f.long_name and f.long_name != f.location.function %}<div class="sub mono">{{ f.long_name }}</div>{% endif %}
+        {% if f.flagged %}<div class="sub">{{ f.flagged }}</div>{% endif %}
+      </td>
+      {% if with_path %}<td class="mono">{{ f.location.path }}:{{ f.location.line }}</td>{% endif %}
+      {{ metric(f.ccn, f.ccn_over) }}{{ metric(f.nloc, false) }}{{ metric(f.length, f.length_over) }}
+      {% if not with_path %}<td class="num">{{ f.location.line }}{% if f.end_line %}–{{ f.end_line }}{% endif %}</td>{% endif %}
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endmacro %}
+
+{% set v = violations %}
+<section class="panel">
+  <h2>위반 함수 {{ v | length }}건</h2>
+  {% if v %}{{ fn_rows(v, true) }}{% else %}<p class="muted">기준을 넘는 함수가 없습니다.</p>{% endif %}
+</section>
+
+{% if r.complete and r.functions %}
+<section class="panel">
+  <h2>전체 함수 {{ r.functions | length }}개</h2>
+  {{ m.filter_bar("kind", chips, "파일·함수 이름 검색") }}
+  {% for module in groups %}
+  {% set mv = module.all_items() | selectattr("violated") | list | length %}
+  <details class="group" data-group{% if mv %} open{% endif %}>
+    <summary>
+      <span class="group-name">{{ module.name }}</span>
+      <span class="group-meta">함수 {{ module.all_items() | length }}개</span>
+      {{ m.count_badges([("failed", mv)]) }}
+    </summary>
+    {% for file in module.children %}
+    {% set fv = file.items | selectattr("violated") | list | length %}
+    <details class="group group-inner" data-group{% if fv %} open{% endif %}>
+      <summary>
+        <span class="group-name mono">{{ file.name }}</span>
+        <span class="group-meta">함수 {{ file.items | length }}개 · 최대 CCN {{ file.items | map(attribute="ccn") | reject("none") | max }}</span>
+        {{ m.count_badges([("failed", fv)]) }}
+      </summary>
+      {{ fn_rows(file.items, false) }}
+    </details>
+    {% endfor %}
+  </details>
+  {% endfor %}
+</section>
+{% endif %}
+<script src="assets/app.js"></script>
+{% endblock %}

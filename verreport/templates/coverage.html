@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block title %}{{ summary.title }} · {{ report.build.project }}{% endblock %}
+{% block content %}
+{% set r = report.coverage %}
+{{ m.page_head(summary, "라벨(테스트 종류)별 · 모듈 → 파일 → 함수") }}
+{% if target_text %}<p class="muted target-line">{{ target_text }}</p>{% endif %}
+{% if not r.names_from_lizard %}
+<p class="notice">Lizard CSV 가 없어 함수 이름은 lcov 의 맹글 이름을 간이 디맹글한 값이고, 함수별 라인 커버리지는 표시하지 않습니다.</p>
+{% endif %}
+
+{% macro pct_cell(c, failed=false) %}
+<td class="num pct-cell{% if failed %} over{% endif %}">
+  {% if c.percent is none %}-{% else %}
+  <span class="bar" aria-hidden="true"><span style="width: {{ '%.1f' | format(c.percent) }}%"></span></span>
+  {{ "%.1f" | format(c.percent) }} %<div class="sub">{{ c.covered }} / {{ c.count }}</div>
+  {% endif %}
+</td>
+{% endmacro %}
+
+<div class="tabs" role="tablist" data-tabs>
+  {% for v in views %}
+  <a class="tab" role="tab" href="#cov-{{ v.lc.label }}" data-tab="cov-{{ v.lc.label }}">
+    {{ v.lc.label }}
+    {% if v.lc.checks %}<span class="pill pill-{{ 'passed' if v.lc.passed else 'failed' }}">{{ '충족' if v.lc.passed else '미달' }}</span>{% endif %}
+  </a>
+  {% endfor %}
+</div>
+
+{% for v in views %}
+{% set lc = v.lc %}
+<section class="tab-panel" data-tab-panel="cov-{{ lc.label }}" data-filter-scope>
+  <h2 class="panel-title">{{ lc.label }}</h2>
+  <div class="tiles">
+    {% for key, name, attr in metrics %}
+    {% set c = lc[attr] %}{% set chk = lc.check_for(key) %}
+    <div class="tile{% if chk and not chk.ok %} tile-fail{% endif %}">
+      <span class="tile-label">{{ name }}</span>
+      <span class="tile-value">{{ "-" if c.percent is none else "%.1f %%" | format(c.percent) }}</span>
+      <span class="sub">{{ c.covered }} / {{ c.count }}{% if chk %} · 목표 {{ chk.target | round(1) }} %{% endif %}</span>
+    </div>
+    {% endfor %}
+  </div>
+
+  <section class="panel">
+    <h2>모듈별</h2>
+    <table class="list">
+      <thead><tr><th>모듈</th>{% for _, name, _ in metrics %}<th class="num">{{ name }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {% for mod in v.modules %}
+        <tr><td>{{ mod.name }}</td>{% for key, _, attr in metrics %}{{ pct_cell(mod.totals[attr]) }}{% endfor %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>파일 · 함수</h2>
+    {{ m.filter_bar("kind", v.chips, "파일·함수 이름 검색") }}
+    {% for mod in v.modules %}
+    <details class="group" data-group{% if mod.unhit %} open{% endif %}>
+      <summary>
+        <span class="group-name">{{ mod.name }}</span>
+        <span class="group-meta">파일 {{ mod.files | length }}개 · 라인 {{ "%.1f" | format(mod.totals.lines.percent or 0) }} %</span>
+        {{ m.count_badges([("failed", mod.unhit)]) }}
+      </summary>
+      {% for f in mod.files %}
+      {% set unhit = f.function_list | rejectattr("hits") | list | length %}
+      <details class="group group-inner" data-group{% if unhit %} open{% endif %}>
+        <summary>
+          <span class="group-name mono">{{ f.location.path }}</span>
+          {% set parts = [] %}
+          {% for _, name, attr in metrics if f[attr].count %}{% set _ = parts.append(name ~ " " ~ "%.1f" | format(f[attr].percent) ~ " %") %}{% endfor %}
+          <span class="group-meta">{{ parts | join(" · ") }}</span>
+          {{ m.count_badges([("failed", unhit)]) }}
+        </summary>
+        {% if f.function_list %}
+        <table class="list">
+          <thead><tr><th>함수</th><th class="num">줄</th><th class="num">호출 수</th><th class="num">라인 (함수 범위)</th></tr></thead>
+          <tbody>
+          {% for fn in f.function_list %}
+            <tr data-row data-kind="{{ 'hit' if fn.hits else 'unhit' }}"
+                data-text="{{ (f.location.path ~ ' ' ~ fn.location.function) | lower }}">
+              <td>
+                <span class="mono">{{ fn.location.function }}</span>
+                {% if fn.mangled and fn.mangled != fn.location.function %}<div class="sub mono" title="lcov 이름">{{ fn.mangled }}</div>{% endif %}
+              </td>
+              <td class="num">{{ fn.location.line }}{% if fn.end_line %}–{{ fn.end_line }}{% endif %}</td>
+              <td class="num">{% if fn.hits %}{{ fn.hits }}{% else %}<span class="pill pill-failed">미실행</span>{% endif %}</td>
+              {% if fn.lines %}{{ pct_cell(fn.lines) }}{% else %}<td class="num">-</td>{% endif %}
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        {% else %}
+        <p class="muted pad">함수 정보 없음 (lcov 없음)</p>
+        {% endif %}
+      </details>
+      {% endfor %}
+    </details>
+    {% endfor %}
+  </section>
+</section>
+{% endfor %}
+<script src="assets/app.js"></script>
+{% endblock %}

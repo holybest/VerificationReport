@@ -1,0 +1,16 @@
+# ClaudeClang 품질 기준(CLAUDE.md 2절)에 맞춘 VERReport 설정
+project = "ClaudeClang"
+strip_prefixes = ["/work/"]   # 컨테이너 안 경로
+
+[thresholds]                  # lizard -C 10 -L 80
+ccn_max = 10
+length_max = 80
+
+[coverage.targets.unit]       # 단위: MC/DC 100 % + 분기 100 %
+mcdc = 100
+branch = 100
+
+[coverage.targets.integration]  # 통합: 함수 100 %
+function = 100
+
+# tdd: 목표 미정 → 측정만

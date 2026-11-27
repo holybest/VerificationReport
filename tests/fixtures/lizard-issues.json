@@ -1,0 +1,12 @@
+{
+ "issues": [
+  {"fileName": "src/a.cpp", "lineStart": 20, "category": "Lizard", "type": "Metric", "severity": "HIGH",
+   "message": "ns::Engine::complex: 순환복잡도 12 > 10"},
+  {"fileName": "src/b.cpp", "lineStart": 70, "category": "Lizard", "type": "Metric", "severity": "HIGH",
+   "message": "ns::long_fn: 순환복잡도 11 > 10, 함수 라인 수 90 > 80"},
+  {"fileName": "src/c.cpp", "lineStart": 5, "category": "Lizard", "type": "Metric", "severity": "HIGH",
+   "message": "weird: src/c.cpp:5: warning: weird has 82 NLOC, 3 CCN, 600 token, 1 PARAM, 95 length"},
+  {"fileName": "src/d.cpp", "lineStart": 9, "category": "Lizard", "type": "Metric", "severity": "HIGH",
+   "message": "mystery: something else"}
+ ]
+}

@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-clang++"
+	tests="21"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="569c1803efaa"
+	time="0"
+	timestamp="2026-11-27T05:26:04"
+	>
+	<testcase name="system.STC_F_001.LeftLockOnlyLeft" classname="system.STC_F_001.LeftLockOnlyLeft" time="0.00870486" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_001.LeftLockOnlyLeft
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_001
+[ RUN      ] STC_F_001.LeftLockOnlyLeft
+[       OK ] STC_F_001.LeftLockOnlyLeft (0 ms)
+[----------] 1 test from STC_F_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_002.AllLockBoth" classname="system.STC_F_002.AllLockBoth" time="0.00820368" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_002.AllLockBoth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_002
+[ RUN      ] STC_F_002.AllLockBoth
+[       OK ] STC_F_002.AllLockBoth (0 ms)
+[----------] 1 test from STC_F_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_003.FourSourcesSameMeaning" classname="system.STC_F_003.FourSourcesSameMeaning" time="0.00816898" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_003.FourSourcesSameMeaning
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_003
+[ RUN      ] STC_F_003.FourSourcesSameMeaning
+[       OK ] STC_F_003.FourSourcesSameMeaning (0 ms)
+[----------] 1 test from STC_F_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_004.UnregisteredSourceRejected" classname="system.STC_F_004.UnregisteredSourceRejected" time="0.00841093" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_004.UnregisteredSourceRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_004
+[ RUN      ] STC_F_004.UnregisteredSourceRejected
+[       OK ] STC_F_004.UnregisteredSourceRejected (0 ms)
+[----------] 1 test from STC_F_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_005.AutoLockBoundary" classname="system.STC_F_005.AutoLockBoundary" time="0.00792838" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_005.AutoLockBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_005
+[ RUN      ] STC_F_005.AutoLockBoundary
+[       OK ] STC_F_005.AutoLockBoundary (0 ms)
+[----------] 1 test from STC_F_005 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_006.LockHeldAfterStopping" classname="system.STC_F_006.LockHeldAfterStopping" time="0.0085677" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_006.LockHeldAfterStopping
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_006
+[ RUN      ] STC_F_006.LockHeldAfterStopping
+[       OK ] STC_F_006.LockHeldAfterStopping (0 ms)
+[----------] 1 test from STC_F_006 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_007.UnlockBoundary" classname="system.STC_F_007.UnlockBoundary" time="0.00916265" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_007.UnlockBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_007
+[ RUN      ] STC_F_007.UnlockBoundary
+[       OK ] STC_F_007.UnlockBoundary (0 ms)
+[----------] 1 test from STC_F_007 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_008.IgnitionOffReleases" classname="system.STC_F_008.IgnitionOffReleases" time="0.00925022" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_008.IgnitionOffReleases
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_008
+[ RUN      ] STC_F_008.IgnitionOffReleases
+[       OK ] STC_F_008.IgnitionOffReleases (0 ms)
+[----------] 1 test from STC_F_008 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_009.SpeedRangeBoundary" classname="system.STC_F_009.SpeedRangeBoundary" time="0.00882296" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_009.SpeedRangeBoundary
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_009
+[ RUN      ] STC_F_009.SpeedRangeBoundary
+[       OK ] STC_F_009.SpeedRangeBoundary (0 ms)
+[----------] 1 test from STC_F_009 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_010.MalformedSpeedNotUsed" classname="system.STC_F_010.MalformedSpeedNotUsed" time="0.00849965" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_010.MalformedSpeedNotUsed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_010
+[ RUN      ] STC_F_010.MalformedSpeedNotUsed
+[       OK ] STC_F_010.MalformedSpeedNotUsed (0 ms)
+[----------] 1 test from STC_F_010 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_011.CommandFieldRejections" classname="system.STC_F_011.CommandFieldRejections" time="0.00922871" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_011.CommandFieldRejections
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_011
+[ RUN      ] STC_F_011.CommandFieldRejections
+[       OK ] STC_F_011.CommandFieldRejections (0 ms)
+[----------] 1 test from STC_F_011 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_012.IgnitionOffBeatsDriverLock" classname="system.STC_F_012.IgnitionOffBeatsDriverLock" time="0.00980616" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_012.IgnitionOffBeatsDriverLock
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_012
+[ RUN      ] STC_F_012.IgnitionOffBeatsDriverLock
+[       OK ] STC_F_012.IgnitionOffBeatsDriverLock (0 ms)
+[----------] 1 test from STC_F_012 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_013.StateTransitions" classname="system.STC_F_013.StateTransitions" time="0.00925082" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_013.StateTransitions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_013
+[ RUN      ] STC_F_013.StateTransitions
+[       OK ] STC_F_013.StateTransitions (0 ms)
+[----------] 1 test from STC_F_013 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_014.RequestTimeIsEvaluationTime" classname="system.STC_F_014.RequestTimeIsEvaluationTime" time="0.00808375" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_014.RequestTimeIsEvaluationTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_014
+[ RUN      ] STC_F_014.RequestTimeIsEvaluationTime
+[       OK ] STC_F_014.RequestTimeIsEvaluationTime (0 ms)
+[----------] 1 test from STC_F_014 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_015.SignalUpdateTimes" classname="system.STC_F_015.SignalUpdateTimes" time="0.00885395" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_015.SignalUpdateTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_015
+[ RUN      ] STC_F_015.SignalUpdateTimes
+[       OK ] STC_F_015.SignalUpdateTimes (0 ms)
+[----------] 1 test from STC_F_015 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_016.OutputsAreLockOrRelease" classname="system.STC_F_016.OutputsAreLockOrRelease" time="0.00884879" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_016.OutputsAreLockOrRelease
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_016
+[ RUN      ] STC_F_016.OutputsAreLockOrRelease
+[       OK ] STC_F_016.OutputsAreLockOrRelease (0 ms)
+[----------] 1 test from STC_F_016 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_NF_001.EvaluationPeriod" classname="system.STC_NF_001.EvaluationPeriod" time="0.00919614" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_NF_001.EvaluationPeriod
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_NF_001
+[ RUN      ] STC_NF_001.EvaluationPeriod
+[       OK ] STC_NF_001.EvaluationPeriod (0 ms)
+[----------] 1 test from STC_NF_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_NF_002.InjectedClockAndRepeatability" classname="system.STC_NF_002.InjectedClockAndRepeatability" time="0.0355902" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_NF_002.InjectedClockAndRepeatability
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_NF_002
+[ RUN      ] STC_NF_002.InjectedClockAndRepeatability
+[       OK ] STC_NF_002.InjectedClockAndRepeatability (26 ms)
+[----------] 1 test from STC_NF_002 (26 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (26 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_NF_003.LanguageConstraint" classname="system.STC_NF_003.LanguageConstraint" time="0.0161648" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_NF_003.LanguageConstraint
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_NF_003
+[ RUN      ] STC_NF_003.LanguageConstraint
+[       OK ] STC_NF_003.LanguageConstraint (7 ms)
+[----------] 1 test from STC_NF_003 (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (7 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_017.CommandBurstProcessedInOrder" classname="system.STC_F_017.CommandBurstProcessedInOrder" time="0.0101012" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_017.CommandBurstProcessedInOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_017
+[ RUN      ] STC_F_017.CommandBurstProcessedInOrder
+[       OK ] STC_F_017.CommandBurstProcessedInOrder (0 ms)
+[----------] 1 test from STC_F_017 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="system.STC_F_018.FirstEvaluationAfterStart" classname="system.STC_F_018.FirstEvaluationAfterStart" time="0.0094045" status="run">
+		<properties>
+			<property name="cmake_labels" value="system"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = STC_F_018.FirstEvaluationAfterStart
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from STC_F_018
+[ RUN      ] STC_F_018.FirstEvaluationAfterStart
+[       OK ] STC_F_018.FirstEvaluationAfterStart (0 ms)
+[----------] 1 test from STC_F_018 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

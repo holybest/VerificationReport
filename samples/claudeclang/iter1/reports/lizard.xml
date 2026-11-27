@@ -1,0 +1,283 @@
+<?xml version="1.0" ?>
+<?xml-stylesheet type="text/xsl" href="https://raw.githubusercontent.com/terryyin/lizard/master/lizard.xsl"?>
+<cppncss>
+	<measure type="Function">
+		<labels>
+			<label>Nr.</label>
+			<label>NCSS</label>
+			<label>CCN</label>
+		</labels>
+		<item name="childlock::ManualClock::ManualClock(...) at src/clock.cpp:19">
+			<value>1</value>
+			<value>1</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::ManualClock::now_ms(...) at src/clock.cpp:21">
+			<value>2</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::ManualClock::set_ms(...) at src/clock.cpp:25">
+			<value>3</value>
+			<value>8</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::ManualClock::advance_ms(...) at src/clock.cpp:35">
+			<value>4</value>
+			<value>8</value>
+			<value>2</value>
+		</item>
+		<average label="NCSS" value="5.0"/>
+		<average label="CCN" value="1.5"/>
+		<item name="childlock::Controller::Controller(...) at src/controller.cpp:24">
+			<value>5</value>
+			<value>1</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::submit_vehicle(...) at src/controller.cpp:26">
+			<value>6</value>
+			<value>5</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::submit_command(...) at src/controller.cpp:33">
+			<value>7</value>
+			<value>5</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::run_due_cycles(...) at src/controller.cpp:39">
+			<value>8</value>
+			<value>9</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::Controller::outputs(...) at src/controller.cpp:50">
+			<value>9</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::decision(...) at src/controller.cpp:54">
+			<value>10</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::last_evaluation_ms(...) at src/controller.cpp:58">
+			<value>11</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::evaluation_count(...) at src/controller.cpp:62">
+			<value>12</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::last_command(...) at src/controller.cpp:66">
+			<value>13</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::Controller::evaluate_at(...) at src/controller.cpp:70">
+			<value>14</value>
+			<value>14</value>
+			<value>2</value>
+		</item>
+		<average label="NCSS" value="4.928571428571429"/>
+		<average label="CCN" value="1.2857142857142858"/>
+		<item name="childlock::next_state(...) at src/decision_engine.cpp:36">
+			<value>15</value>
+			<value>7</value>
+			<value>3</value>
+		</item>
+		<item name="childlock::is_ignition_off(...) at src/decision_engine.cpp:49">
+			<value>16</value>
+			<value>4</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::is_moving(...) at src/decision_engine.cpp:59">
+			<value>17</value>
+			<value>4</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::is_stationary(...) at src/decision_engine.cpp:69">
+			<value>18</value>
+			<value>4</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::set_sides(...) at src/decision_engine.cpp:81">
+			<value>19</value>
+			<value>10</value>
+			<value>3</value>
+		</item>
+		<item name="childlock::apply_command(...) at src/decision_engine.cpp:99">
+			<value>20</value>
+			<value>15</value>
+			<value>4</value>
+		</item>
+		<item name="childlock::apply_normal_rules(...) at src/decision_engine.cpp:122">
+			<value>21</value>
+			<value>12</value>
+			<value>3</value>
+		</item>
+		<item name="childlock::DecisionEngine::evaluate(...) at src/decision_engine.cpp:137">
+			<value>22</value>
+			<value>13</value>
+			<value>3</value>
+		</item>
+		<item name="childlock::DecisionEngine::current(...) at src/decision_engine.cpp:152">
+			<value>23</value>
+			<value>3</value>
+			<value>1</value>
+		</item>
+		<average label="NCSS" value="6.130434782608695"/>
+		<average label="CCN" value="1.7826086956521738"/>
+		<item name="childlock::lookup(...) at src/input_normalizer.cpp:71">
+			<value>24</value>
+			<value>9</value>
+			<value>2</value>
+		</item>
+		<item name="childlock::parse_number(...) at src/input_normalizer.cpp:87">
+			<value>25</value>
+			<value>11</value>
+			<value>4</value>
+		</item>
+		<item name="childlock::make_speed(...) at src/input_normalizer.cpp:105">
+			<value>26</value>
+			<value>11</value>
+			<value>5</value>
+		</item>
+		<item name="childlock::make_enum_signal(...) at src/input_normalizer.cpp:125">
+			<value>27</value>
+			<value>11</value>
+			<value>3</value>
+		</item>
+		<item name="childlock::source_time_ms(...) at src/input_normalizer.cpp:143">
+			<value>28</value>
+			<value>9</value>
+			<value>5</value>
+		</item>
+		<item name="childlock::check_command(...) at src/input_normalizer.cpp:159">
+			<value>29</value>
+			<value>13</value>
+			<value>7</value>
+		</item>
+		<item name="childlock::normalize_vehicle(...) at src/input_normalizer.cpp:175">
+			<value>30</value>
+			<value>10</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::normalize_command(...) at src/input_normalizer.cpp:186">
+			<value>31</value>
+			<value>7</value>
+			<value>1</value>
+		</item>
+		<average label="NCSS" value="7.161290322580645"/>
+		<average label="CCN" value="2.225806451612903"/>
+		<item name="childlock::to_string(...) at src/types.cpp:49">
+			<value>32</value>
+			<value>4</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::to_string(...) at src/types.cpp:54">
+			<value>33</value>
+			<value>4</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::to_string(...) at src/types.cpp:59">
+			<value>34</value>
+			<value>4</value>
+			<value>1</value>
+		</item>
+		<item name="childlock::to_string(...) at src/types.cpp:64">
+			<value>35</value>
+			<value>4</value>
+			<value>1</value>
+		</item>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+	</measure>
+	<measure type="File">
+		<labels>
+			<label>Nr.</label>
+			<label>NCSS</label>
+			<label>CCN</label>
+			<label>Functions</label>
+		</labels>
+		<item name="src/clock.cpp">
+			<value>1</value>
+			<value>23</value>
+			<value>6</value>
+			<value>4</value>
+		</item>
+		<item name="src/controller.cpp">
+			<value>2</value>
+			<value>53</value>
+			<value>12</value>
+			<value>10</value>
+		</item>
+		<item name="src/decision_engine.cpp">
+			<value>3</value>
+			<value>79</value>
+			<value>23</value>
+			<value>9</value>
+		</item>
+		<item name="src/input_normalizer.cpp">
+			<value>4</value>
+			<value>113</value>
+			<value>28</value>
+			<value>8</value>
+		</item>
+		<item name="src/types.cpp">
+			<value>5</value>
+			<value>37</value>
+			<value>4</value>
+			<value>4</value>
+		</item>
+		<item name="include/childlock/clock.hpp">
+			<value>6</value>
+			<value>24</value>
+			<value>0</value>
+			<value>0</value>
+		</item>
+		<item name="include/childlock/controller.hpp">
+			<value>7</value>
+			<value>31</value>
+			<value>0</value>
+			<value>0</value>
+		</item>
+		<item name="include/childlock/decision_engine.hpp">
+			<value>8</value>
+			<value>12</value>
+			<value>0</value>
+			<value>0</value>
+		</item>
+		<item name="include/childlock/input_normalizer.hpp">
+			<value>9</value>
+			<value>8</value>
+			<value>0</value>
+			<value>0</value>
+		</item>
+		<item name="include/childlock/types.hpp">
+			<value>10</value>
+			<value>83</value>
+			<value>0</value>
+			<value>0</value>
+		</item>
+		<average label="NCSS" value="46.3"/>
+		<average label="CCN" value="7.3"/>
+		<average label="Functions" value="3.5"/>
+		<sum label="NCSS" value="463"/>
+		<sum label="CCN" value="73"/>
+		<sum label="Functions" value="35"/>
+		<average label="NCSS" value="6.8"/>
+		<average label="CCN" value="2.085714285714286"/>
+	</measure>
+</cppncss>
+

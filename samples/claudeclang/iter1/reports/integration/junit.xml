@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-clang++"
+	tests="4"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="569c1803efaa"
+	time="0"
+	timestamp="2026-11-27T05:26:04"
+	>
+	<testcase name="integration.IF001.EndToEnd_DriveCycle" classname="integration.IF001.EndToEnd_DriveCycle" time="0.00839448" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = IF001.EndToEnd_DriveCycle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IF001
+[ RUN      ] IF001.EndToEnd_DriveCycle
+[       OK ] IF001.EndToEnd_DriveCycle (0 ms)
+[----------] 1 test from IF001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="integration.IF002.InvalidInputs_PropagateToDecision" classname="integration.IF002.InvalidInputs_PropagateToDecision" time="0.00824982" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = IF002.InvalidInputs_PropagateToDecision
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IF002
+[ RUN      ] IF002.InvalidInputs_PropagateToDecision
+[       OK ] IF002.InvalidInputs_PropagateToDecision (0 ms)
+[----------] 1 test from IF002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="integration.IF002.IF003_DirectContract" classname="integration.IF002.IF003_DirectContract" time="0.00924015" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = IF002.IF003_DirectContract
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IF002
+[ RUN      ] IF002.IF003_DirectContract
+[       OK ] IF002.IF003_DirectContract (0 ms)
+[----------] 1 test from IF002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="integration.IF004.ClockContract_DrivesEvaluationTiming" classname="integration.IF004.ClockContract_DrivesEvaluationTiming" time="0.00832959" status="run">
+		<properties>
+			<property name="cmake_labels" value="integration"/>
+		</properties>
+		<system-out>Running main() from gmock_main.cc
+Note: Google Test filter = IF004.ClockContract_DrivesEvaluationTiming
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IF004
+[ RUN      ] IF004.ClockContract_DrivesEvaluationTiming
+[       OK ] IF004.ClockContract_DrivesEvaluationTiming (0 ms)
+[----------] 1 test from IF004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

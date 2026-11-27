@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ summary.title }} · {{ report.build.project }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>{{ summary.title }}</h1>
+    <p class="muted">모듈 → 파일 → 함수 단위 상세 결과가 이 페이지에 표시됩니다.</p>
+  </div>
+  <span class="badge badge-{{ summary.status.value }}">{{ summary.status.label }}</span>
+</section>
+<section class="panel">
+  <p class="muted">{{ summary.note }}</p>
+  <a class="button" href="index.html">대시보드로 돌아가기</a>
+</section>
+{% endblock %}
